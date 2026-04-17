@@ -1,0 +1,21 @@
+[project]
+name = "quantum-experiments"
+version = "0.1.0"
+description = "Quantum and classical experiments for star classification"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "scikit-learn",
+    "pennylane",
+    "torch",
+]
+
+[tool.uv]
+package = false
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
